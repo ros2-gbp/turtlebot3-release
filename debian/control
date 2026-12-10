@@ -1,0 +1,12 @@
+Source: ros-lyrical-turtlebot3-bringup
+Section: misc
+Priority: optional
+Maintainer: "Pyo" <pyo@robotis.com>
+Build-Depends: debhelper (>= 9.0.0), ros-lyrical-ament-cmake, ros-lyrical-ros-workspace
+Homepage: http://turtlebot3.robotis.com
+Standards-Version: 3.9.2
+
+Package: ros-lyrical-turtlebot3-bringup
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-lyrical-hls-lfcd-lds-driver, ros-lyrical-robot-state-publisher, ros-lyrical-rviz2, ros-lyrical-turtlebot3-description, ros-lyrical-turtlebot3-node, ros-lyrical-ros-workspace
+Description: ROS 2 launch scripts for starting the TurtleBot3
