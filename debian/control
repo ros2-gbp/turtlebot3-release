@@ -1,0 +1,12 @@
+Source: ros-lyrical-turtlebot3
+Section: misc
+Priority: optional
+Maintainer: "Pyo" <pyo@robotis.com>
+Build-Depends: debhelper (>= 9.0.0), ros-lyrical-ament-cmake, ros-lyrical-ros-workspace
+Homepage: http://turtlebot3.robotis.com
+Standards-Version: 3.9.2
+
+Package: ros-lyrical-turtlebot3
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-lyrical-turtlebot3-bringup, ros-lyrical-turtlebot3-cartographer, ros-lyrical-turtlebot3-description, ros-lyrical-turtlebot3-example, ros-lyrical-turtlebot3-navigation2, ros-lyrical-turtlebot3-node, ros-lyrical-turtlebot3-teleop, ros-lyrical-ros-workspace
+Description: ROS 2 packages for TurtleBot3
